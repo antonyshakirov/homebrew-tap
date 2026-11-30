@@ -1,14 +1,14 @@
 cask "hop" do
-  version "2.5.9"
+  version "2.5.10"
 
   # One build per architecture: each carries only the code its own processor
   # runs, so neither download is heavier than it has to be.
   on_arm do
-    sha256 "3fc3f1a95c4f7f9e05e2c23cd8e954f66b7d6010c665fe81e923eebbc1b81e90"
+    sha256 "d8d178fd5a86fdcd405e1910201c22e5d57f57429ca4e6350d7e66a38a8b9fd2"
     url "https://github.com/antonyshakirov/hop/releases/download/v#{version}/Hop.dmg"
   end
   on_intel do
-    sha256 "4558dee9b449b97d6e91b5c1bf80a981bad08b7ae825aff435c94b418116f199"
+    sha256 "df088418a395b5da19ad3332896feceb872de2667f2f4d4812ace8cb86e51b88"
     url "https://github.com/antonyshakirov/hop/releases/download/v#{version}/Hop-intel.dmg"
   end
   name "Hop"
